@@ -14,7 +14,7 @@ export const BUSINESS = {
   mapsLink: 'https://maps.app.goo.gl/dbcfA88CH3rfEgM96',
 };
 
-export const LOGO_IMAGE = '/images/WhatsApp_Image_2026-12-15_at_11.01.02.jpeg';
+export const LOGO_IMAGE = '/images/logo.jpeg';
 
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
@@ -24,21 +24,21 @@ export const NAV_LINKS = [
   { label: 'Contact', href: '#contact' },
 ];
 
-export const HERO_IMAGE = '/images/image copy 5.png';
-export const ABOUT_IMAGE = '/images/image copy 4.png';
+export const HERO_IMAGE = '/images/wedding-stage.png';
+export const ABOUT_IMAGE = '/images/tent-arrangement.png';
 
 export const SERVICES = [
   {
     title: 'Wedding Decoration',
     number: '01',
     description: 'Thoughtful decoration and venue styling for wedding celebrations in Aligarh.',
-    image: '/images/image copy 5.png',
+    image: '/images/wedding-stage.png',
   },
   {
     title: 'Birthday Decoration',
     number: '02',
     description: 'Colourful draping, lighting and event details for a celebration with character.',
-    image: '/images/image copy 6.png',
+    image: '/images/birthday-setup.png',
   },
   {
     title: 'Anniversary Decoration',
@@ -50,25 +50,25 @@ export const SERVICES = [
     title: 'Wedding Stage Decoration',
     number: '04',
     description: 'Stage, sound and lighting arrangements that give the celebration a strong centrepiece.',
-    image: '/images/image copy 7.png',
+    image: '/images/floral-decor.png',
   },
   {
     title: 'Tent House Arrangements',
     number: '05',
     description: 'Canopy, fabric, flooring and seating arrangements for gatherings and events.',
-    image: '/images/image copy 4.png',
+    image: '/images/tent-arrangement.png',
   },
 ];
 
 export const GALLERY = [
-  { image: '/images/image copy 5.png', alt: 'Client photograph of a decorated wedding stage', label: 'Wedding Stage', tall: false },
-  { image: '/images/image copy 7.png', alt: 'Client photograph of a marigold decoration setup', label: 'Floral Decoration', tall: true },
-  { image: '/images/image copy 4.png', alt: 'Client photograph of a ceiling drape and lighting arrangement', label: 'Tent House Arrangement', tall: true },
-  { image: '/images/image copy 6.png', alt: 'Client photograph of a colourful tent and seating arrangement', label: 'Event Arrangement', tall: true },
-  { image: '/images/image copy 3.png', alt: 'Client photograph of an evening seating arrangement', label: 'Celebration Setup', tall: false },
-  { image: '/images/image copy 2.png', alt: 'Client photograph of a decorated tent walkway', label: 'Draping & Decor', tall: true },
-  { image: '/images/image copy.png', alt: 'Client photograph of colourful entrance draping', label: 'Entrance Decor', tall: true },
-  { image: '/images/image.png', alt: 'Client photograph of event stage and lighting', label: 'Stage & Lighting', tall: false },
+  { image: '/images/wedding-stage.png', alt: 'Client photograph of a decorated wedding stage', label: 'Wedding Stage', tall: false },
+  { image: '/images/floral-decor.png', alt: 'Client photograph of a marigold decoration setup', label: 'Floral Decoration', tall: true },
+  { image: '/images/tent-arrangement.png', alt: 'Client photograph of a ceiling drape and lighting arrangement', label: 'Tent House Arrangement', tall: true },
+  { image: '/images/birthday-setup.png', alt: 'Client photograph of a colourful tent and seating arrangement', label: 'Event Arrangement', tall: true },
+  { image: '/images/evening-seating.png', alt: 'Client photograph of an evening seating arrangement', label: 'Celebration Setup', tall: false },
+  { image: '/images/tent-walkway.png', alt: 'Client photograph of a decorated tent walkway', label: 'Draping & Decor', tall: true },
+  { image: '/images/entrance-draping.png', alt: 'Client photograph of colourful entrance draping', label: 'Entrance Decor', tall: true },
+  { image: '/images/stage-event.png', alt: 'Client photograph of event stage and lighting', label: 'Stage & Lighting', tall: false },
 ];
 
 export const EVENT_TYPES = [
